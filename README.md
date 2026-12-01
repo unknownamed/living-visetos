@@ -1,13 +1,12 @@
 # 리빙 비세토스 (Living Visetos)
 
-> **관객이 서면 패턴이 태어나고, 그 패턴이 가방이 된다.**
-> 카메라 앞에 선 사람의 색·움직임·리듬이 그 사람만의 패턴이 되어, 실루엣과 3D 가방에 실시간으로 입혀지고, QR로 폰에 배달되는 **무인 키오스크 체험**입니다.
+카메라 앞에서 움직이면 관객의 색과 리듬이 패턴으로 바뀝니다. 그 패턴을 3D 가방에 입혀 보고, 완성된 결과를 QR 코드로 가져가는 무인 키오스크입니다.
 
-팀 **빽빽한하마** · 라이브 데모 **https://visetos.w00.kr**
+팀 빽빽한하마 · [키오스크 체험](https://visetos.w00.kr) · [패턴 생성 코드](src/pattern)
 
-| ATTRACT — 유휴 무대 | TRANSFORM — 씨앗 색 추출 | OWN — QR 전달 |
-| :---: | :---: | :---: |
-| ![유휴 무대](docs/images/stage-attract.jpg) | ![씨앗 추출](docs/images/stage-transform.jpg) | ![QR 카드](docs/images/stage-qr.jpg) |
+<a href="docs/images/stage-transform.jpg"><img src="docs/images/stage-transform.jpg" width="320" alt="관객의 색을 추출해 개인 패턴으로 바꾸는 세로형 키오스크 화면"></a>
+
+[대기 화면](docs/images/stage-attract.jpg) · [결과를 전달하는 QR 화면](docs/images/stage-qr.jpg)
 
 ## 체험 여정 (90초, 완전 무인)
 
