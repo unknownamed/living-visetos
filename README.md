@@ -2,7 +2,11 @@
 
 카메라 앞에서 움직이면 관객의 색과 리듬이 패턴으로 바뀝니다. 그 패턴을 3D 가방에 입혀 보고, 완성된 결과를 QR 코드로 가져가는 무인 키오스크입니다.
 
-팀 빽빽한하마 · [키오스크 체험](https://visetos.w00.kr) · [패턴 생성 코드](src/pattern)
+창원대 멋쟁이사자처럼 1기 · 팀 빽빽한하마
+
+2026년 8월 25일 코엑스 마곡에서 열린 **멋쟁이사자처럼 대학 14기 중앙 해커톤**에 참가했습니다. 참가 결과는 미수상입니다. [행사 안내](https://coexmagok.co.kr/exhibitions/멋쟁이사자처럼-대학-14기-중앙-해커톤/)
+
+ [키오스크 체험](https://visetos.w00.kr) · [패턴 생성 코드](src/pattern)
 
 <a href="docs/images/stage-transform.jpg"><img src="docs/images/stage-transform.jpg" width="320" alt="관객의 색을 추출해 개인 패턴으로 바꾸는 세로형 키오스크 화면"></a>
 
