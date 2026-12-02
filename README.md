@@ -6,9 +6,9 @@
 
 **황대겸이 맡은 부분** · 카메라에서 추출한 색과 움직임을 반복 무늬로 바꾸는 패턴 엔진을 구현했습니다. [패턴 생성 코드](src/pattern) · [키오스크 체험](https://visetos.w00.kr)
 
-<a href="docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="680" alt="모의 카메라 입력에서 패턴을 만들어 가방에 적용한 실제 실행"></a>
+<a href="https://cdn.jsdelivr.net/gh/unknownamed/living-visetos@5cf0779858bff09a324719a52f37e77f9ff09642/docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="680" alt="모의 카메라 입력에서 패턴을 만들어 가방에 적용한 실제 실행"></a>
 
-[패턴 생성 시연 영상](docs/demo/walkthrough.mp4) · [현장용 세로 화면](docs/images/stage-transform.jpg)
+[패턴 생성 시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/living-visetos@5cf0779858bff09a324719a52f37e77f9ff09642/docs/demo/walkthrough.mp4) · [현장용 세로 화면](docs/images/stage-transform.jpg)
 
 [대기 화면](docs/images/stage-attract.jpg) · [결과를 전달하는 QR 화면](docs/images/stage-qr.jpg)
 
