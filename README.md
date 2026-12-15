@@ -2,9 +2,9 @@
 
 카메라 앞에서 움직이면 관객의 색과 리듬이 패턴으로 바뀌고, 그 패턴을 3D 가방에 입혀 QR 코드로 가져가는 무인 키오스크입니다. 행사장에서 관객이 90초 안에 혼자 체험을 마치도록 만들었습니다.
 
-<img src="docs/demo/walkthrough.gif" width="680" alt="모의 카메라 입력에서 패턴을 만들어 가방에 적용하는 실행 화면">
+<img src="docs/demo/walkthrough.gif" width="300" alt="카메라 사용에 동의하면 색과 움직임으로 만든 패턴이 3D 가방에 입혀지고, 이름을 지어 결과를 받는 화면">
 
-[패턴 생성 시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/living-visetos@5cf0779858bff09a324719a52f37e77f9ff09642/docs/demo/walkthrough.mp4)
+카메라 대신 모의 입력으로 녹화했습니다. [체험 흐름 시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/living-visetos@5cf0779858bff09a324719a52f37e77f9ff09642/docs/demo/walkthrough.mp4)
 
 <img src="docs/images/stage-attract.jpg" width="180" alt="대기 화면"> <img src="docs/images/stage-transform.jpg" width="180" alt="패턴을 짓는 중 화면"> <img src="docs/images/stage-qr.jpg" width="180" alt="결과를 전달하는 QR 화면">
 
